@@ -1,0 +1,11 @@
+{
+  
+  "num_capas":3,
+  "partic":[2, 2, 1],
+  "neuronas":[18, 18, 9],
+  "entradas":[9, 18, 18],
+  "delta":0.005,
+  "activacion":"leakyRelu",
+  "activacion_f":"leakyRelu"
+  
+}

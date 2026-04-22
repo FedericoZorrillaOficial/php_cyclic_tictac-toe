@@ -1,0 +1,16 @@
+{ 
+ "pesos":[
+  "/_parametros/capa_1/paticion_pesos_1.json",
+  "/_parametros/capa_1/paticion_pesos_2.json",
+  "/_parametros/capa_2/paticion_pesos_1.json",
+  "/_parametros/capa_2/paticion_pesos_2.json",
+  "/_parametros/capa_3/paticion_pesos_1.json"
+  ],  
+ "sesgos":[
+  "/_parametros/capa_1/paticion_sesgos_1.json",
+  "/_parametros/capa_1/paticion_sesgos_2.json",
+  "/_parametros/capa_2/paticion_sesgos_1.json",
+  "/_parametros/capa_2/paticion_sesgos_2.json",
+  "/_parametros/capa_3/paticion_sesgos_1.json"
+  ] 
+}
